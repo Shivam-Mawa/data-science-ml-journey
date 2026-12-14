@@ -226,3 +226,6 @@ __marimo__/
 
 # Jupyter notebook checkpoints
 .ipynb_checkpoints/
+# Local development settings
+.vscode/
+.ipynb_checkpoints/
