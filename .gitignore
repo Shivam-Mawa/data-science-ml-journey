@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# VS Code local settings
+.vscode/
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
